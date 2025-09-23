@@ -1,0 +1,48 @@
+/* ⋆.ೃ࿔*:･ Importações */
+
+@font-face {
+  font-family: "Aviorte";
+  src: url("assets/fonts/aviorte.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap");
+
+/* ⋆.ೃ࿔*:･ Variaveis */
+
+:root {
+  --vermelho-escuro: #5A0F12; 
+  --vermelho-sangue: #7B1C18;  
+  --preto-esfumado: #1A1411;    
+  --verde-escuro: #2C302C;     
+  --branco-suave: #F5F2F0;   
+  --cinza-escuro: #2A2624;       
+  --transparente: transparent;
+}
+
+/* ⋆.ೃ࿔*:･ Reset básico */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: "Trajan", "Times New Roman", serif;
+  background: var(--preto-esfumado);
+  color: var(--branco-suave);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ⋆.ೃ࿔*:･ Componentes Basicos */
+
+/*  */
